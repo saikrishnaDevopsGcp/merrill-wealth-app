@@ -1,0 +1,12 @@
+{
+  "name": "merrill-private-wealth-api",
+  "version": "1.0.0",
+  "description": "Bank of America - Merrill Private Wealth Management API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
